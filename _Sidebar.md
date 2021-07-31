@@ -1,7 +1,5 @@
 ## Aircraft
 ### [X-1](https://github.com/pike82/KSP-V1.3.1-RP-1/wiki/X-1)
-### [X-2](https://github.com/pike82/KSP-V1.3.1-RP-1/wiki/X-2)
-### [X-3](https://github.com/pike82/KSP-V1.3.1-RP-1/wiki/X-3)
 
 ## Sounding Rockets
 ### [Volley Class](https://github.com/pike82/KSP-V1.3.1-RP-1/wiki/Volley-Class)
