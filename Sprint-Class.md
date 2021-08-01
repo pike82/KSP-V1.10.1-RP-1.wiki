@@ -1,13 +1,13 @@
 # Sprint Class
 
-First real sounding rocket which has a solid rocket booster and then liquid second stage and is capable of getting to the Karman line if angled correctly. 
+First real sounding rocket which has a solid rocket booster and then liquid second stage and is capable of maybe getting to the Karman line. 
 
 This Class consists of:\
 [Sprint Mk1](#Sprint-Mk1)
 ***
 
 # Sprint Mk1
-![](https://i.imgur.com/TYH2gXw.png)
+![](https://i.imgur.com/YtQTSEu.png)
 
 ## Parameters
 **Class:** Sounding Rocket
@@ -20,9 +20,9 @@ This Class consists of:\
 
 **Build Costs:** 108
 ## Files
-**Craft file:** [Sprint](https://github.com/pike82/KSP-V1.3.1-RP-1/blob/master/Craft/Sprint%20Mk1.craft)
+**Craft file:** [Sprint](https://github.com/pike82/KSP-V1.10.1-RP-1/blob/master/Craft/Sprint%20Mk1.craft)
 
-**KOS Code:** [KOS Sprint](https://github.com/pike82/KSP-V1.3.1-RP-1/blob/master/Sounding_Rockets/Sprint1.ks)
+**KOS Code:** [KOS Sprint](https://github.com/pike82/KSP-V1.10.1-RP-1/blob/master/Sounding_Rockets/Sprint.ks)
 ## Misc
 **Comments:** 
 Payload- Sounding Rocket
