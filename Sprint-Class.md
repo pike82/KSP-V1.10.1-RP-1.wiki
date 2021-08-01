@@ -14,11 +14,11 @@ This Class consists of:\
 
 **Type:** Sub-orbital
 
-**R&D Costs:** Approx 3,000
+**R&D Costs:** Approx 2,500
 
 **R&D Tech Level:** Starting
 
-**Build Costs:** 108
+**Build Costs:** 101
 ## Files
 **Craft file:** [Sprint](https://github.com/pike82/KSP-V1.10.1-RP-1/blob/master/Craft/Sprint%20Mk1.craft)
 
