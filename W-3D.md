@@ -3,7 +3,7 @@
 First aircraft to achieve low level missions and can pass the sound barrier in a dive.
 
 # W-3D
-![](https://i.imgur.com/https://imgur.com/hHAbQDh.png)
+![](https://i.imgur.com/hHAbQDh.png)
 
 ## Parameters
 **Class:** Aircraft
