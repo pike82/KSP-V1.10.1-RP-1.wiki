@@ -3,7 +3,7 @@
 First aircraft to achieve low level missions and can pass the sound barrier in a dive.
 
 # W-3D
-![](https://i.imgur.com/YtQTSEu.png)
+![](https://i.imgur.com/https://imgur.com/hHAbQDh.png)
 
 ## Parameters
 **Class:** Aircraft
@@ -14,6 +14,6 @@ First aircraft to achieve low level missions and can pass the sound barrier in a
 
 **R&D Tech Level:** Starting
 
-**Build Costs:** 1390
+**Build Costs:** 390
 ## Files
 **Craft file:** [W-3D](https://github.com/pike82/KSP-V1.10.1-RP-1/blob/master/Craft/W-3D.craft)
