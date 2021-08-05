@@ -4,7 +4,8 @@ First real sounding rocket which has a solid rocket booster and then liquid seco
 
 This Class consists of:\
 [Sprint Mk1](#Sprint-Mk1)\
-[Sprint Mk2](#Sprint-Mk2)
+[Sprint Mk2](#Sprint-Mk2)\
+[Sprint Mk2-R](#Sprint-Mk2-R)
 ***
 
 # Sprint Mk1
@@ -49,6 +50,26 @@ No payload only science
 ## Misc
 **Comments:** 
 Extended body with upgraded engine.
-* (10 Angle) - 99km
-* (15 Angle) - 80km
+***
+# Sprint Mk2-R
+![](https://i.imgur.com/nXI7PbM.png)
+
+## Parameters
+**Class:** Sounding Rocket
+
+**Type:** Sub-orbital
+
+**R&D Costs:** Approx 5
+
+**R&D Tech Level:** 1st Engine
+
+**Build Costs:** 125
+## Files
+**Craft file:** [Sprint Mk2-R](https://github.com/pike82/KSP-V1.10.1-RP-1/blob/master/Craft/Sprint%20Mk2-R.craft)
+
+**KOS Code:** [KOS Sprint](https://github.com/pike82/KSP-V1.10.1-RP-1/blob/master/Sounding_Rockets/Sprint.ks)
+## Misc
+**Comments:** 
+Contains staged nosecone and parachute
+
 ***
