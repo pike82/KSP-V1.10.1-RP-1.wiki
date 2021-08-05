@@ -30,7 +30,7 @@ No payload only science
 ***
 
 # Sprint Mk2
-![](https://i.imgur.com/YtQTSEu.png)
+![](https://i.imgur.com/QIAjaLa.png)
 
 ## Parameters
 **Class:** Sounding Rocket
