@@ -1,6 +1,6 @@
 ## Aircraft
 ### [W-3D](https://github.com/pike82/KSP-V1.10.1-RP-1/wiki/W-3D)
-### [X-1 TBC](https://github.com/pike82/KSP-V1.3.1-RP-1/wiki/X-1)
+### [X-1](https://github.com/pike82/KSP-V1.3.1-RP-1/wiki/X-1)
 
 ## Sounding Rockets
 ### [Sprint Class](https://github.com/pike82/KSP-V1.10.1-RP-1/wiki/Sprint-Class)
