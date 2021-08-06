@@ -27,7 +27,7 @@ This Class consists of:\
 **KOS Code:** [KOS Sprint](https://github.com/pike82/KSP-V1.10.1-RP-1/blob/master/Sounding_Rockets/Sprint.ks)
 ## Misc
 **Comments:** 
-No payload only science
+No payload only science, which can just get to the Karman line
 ***
 
 # Sprint Mk2
@@ -49,7 +49,7 @@ No payload only science
 **KOS Code:** [KOS Sprint](https://github.com/pike82/KSP-V1.10.1-RP-1/blob/master/Sounding_Rockets/Sprint.ks)
 ## Misc
 **Comments:** 
-Extended body with upgraded engine.
+Extended body with upgraded engine which can reach space.
 ***
 # Sprint Mk2-R
 ![](https://i.imgur.com/nXI7PbM.png)
@@ -70,6 +70,6 @@ Extended body with upgraded engine.
 **KOS Code:** [KOS Sprint](https://github.com/pike82/KSP-V1.10.1-RP-1/blob/master/Sounding_Rockets/Sprint.ks)
 ## Misc
 **Comments:** 
-Contains staged nosecone and parachute
+Contains staged nosecone and parachute which can reach space and return.
 
 ***
