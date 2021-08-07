@@ -14,11 +14,11 @@ This Class consists of:\
 
 **Type:** Sub-orbital
 
-**R&D Costs:** Approx 2,500
+**R&D Costs:** Approx 3,300
 
-**R&D Tech Level:** First level Engines
+**R&D Tech Level:** 1st Engine
 
-**Build Costs:** 101
+**Build Costs:** 705
 ## Files
 **Craft file:** [Archer Mk1](https://github.com/pike82/KSP-V1.10.1-RP-1/blob/master/Craft/Archer%20Mk1.craft)
 
