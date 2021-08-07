@@ -1,13 +1,13 @@
-# Sprint Class
+# Archer Class
 
-First real sounding rocket which has a solid rocket booster and then liquid second stage and is capable of maybe getting to the Karman line. 
+First multistage sounding rocket and is capable of 3000km down range. 
 
 This Class consists of:\
-[Sprint Mk1](#Sprint-Mk1)
+[Archer Mk1](#Archer-Mk1)
 ***
 
-# Sprint Mk1
-![](https://i.imgur.com/YtQTSEu.png)
+# Archer Mk1
+![](https://i.imgur.com/qQu0Xi0.png)
 
 ## Parameters
 **Class:** Sounding Rocket
@@ -16,16 +16,14 @@ This Class consists of:\
 
 **R&D Costs:** Approx 2,500
 
-**R&D Tech Level:** Starting
+**R&D Tech Level:** First level Engines
 
 **Build Costs:** 101
 ## Files
-**Craft file:** [Sprint](https://github.com/pike82/KSP-V1.10.1-RP-1/blob/master/Craft/Sprint%20Mk1.craft)
+**Craft file:** [Archer Mk1](https://github.com/pike82/KSP-V1.10.1-RP-1/blob/master/Craft/Archer%20Mk1.craft)
 
-**KOS Code:** [KOS Sprint](https://github.com/pike82/KSP-V1.10.1-RP-1/blob/master/Sounding_Rockets/Sprint.ks)
+**KOS Code:** [KOS Archer](https://github.com/pike82/KSP-V1.10.1-RP-1/blob/master/Sounding_Rockets/Archer.ks)
 ## Misc
 **Comments:** 
-Payload- Sounding Rocket
-* (10 Angle) - 99km
-* (15 Angle) - 80km
+Payload-Nil for downrange
 ***
