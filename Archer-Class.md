@@ -25,5 +25,6 @@ This Class consists of:\
 **KOS Code:** [KOS Archer](https://github.com/pike82/KSP-V1.10.1-RP-1/blob/master/Sounding_Rockets/Archer.ks)
 ## Misc
 **Comments:** 
-Payload-Nil for downrange
+Payload-Nil for 3000 km downrange
+Removing the engines and filling the tanks with 370 units of sounding payload allows so downrange and altitude contracts to be completed.
 ***
