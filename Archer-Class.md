@@ -4,8 +4,8 @@ First multistage sounding rocket and is capable of 3000km down range.
 
 This Class consists of:\
 [Archer Mk1](#Archer-Mk1)\
-[Archer Mk1](#Archer-Mk1-Bio)\
-[Archer Mk1](#Archer-Mk1-Film)
+[Archer Mk1-Bio](#Archer-Mk1-Bio)\
+[Archer Mk1-Film](#Archer-Mk1-Film)
 ***
 
 # Archer Mk1
