@@ -3,7 +3,9 @@
 First multistage sounding rocket and is capable of 3000km down range. 
 
 This Class consists of:\
-[Archer Mk1](#Archer-Mk1)
+[Archer Mk1](#Archer-Mk1)\
+[Archer Mk1](#Archer-Mk1-Bio)\
+[Archer Mk1](#Archer-Mk1-Film)
 ***
 
 # Archer Mk1
@@ -28,5 +30,52 @@ This Class consists of:\
 
 Payload-Nil for 3000 km downrange
 
-Removing the engines and filling the tanks with 370 units of sounding payload allows so downrange and altitude contracts to be completed.
+Removing the engines and filling the tanks with 370 units of sounding payload allows so downrange and altitude contracts to be completed. This allows up to 200 AP and 600km Downrange.
+***
+
+# Archer Mk1-Bio
+![](https://i.imgur.com/qQu0Xi0.png)
+
+## Parameters
+**Class:** Sounding Rocket
+
+**Type:** Sub-orbital
+
+**R&D Costs:** Nil
+
+**R&D Tech Level:** 1st Engine
+
+**Build Costs:** 705 - TBC
+## Files
+**Craft file:** [Archer Mk1](https://github.com/pike82/KSP-V1.10.1-RP-1/blob/master/Craft/Archer%20Mk1%20Bio.craft)
+
+**KOS Code:** [KOS Archer](https://github.com/pike82/KSP-V1.10.1-RP-1/blob/master/Sounding_Rockets/Archer.ks)
+## Misc
+**Comments:** 
+
+Set pitch to 85.
+
+***
+
+# Archer Mk1-Film
+![](https://i.imgur.com/qQu0Xi0.png)
+
+## Parameters
+**Class:** Sounding Rocket
+
+**Type:** Sub-orbital
+
+**R&D Costs:** Nil
+
+**R&D Tech Level:** 1st Engine
+
+**Build Costs:** 705 TBC
+## Files
+**Craft file:** [Archer Mk1](https://github.com/pike82/KSP-V1.10.1-RP-1/blob/master/Craft/Archer%20Mk1%20Film.craft)
+
+**KOS Code:** [KOS Archer](https://github.com/pike82/KSP-V1.10.1-RP-1/blob/master/Sounding_Rockets/Archer.ks)
+## Misc
+**Comments:** 
+
+Set pitch to 85.
 ***
