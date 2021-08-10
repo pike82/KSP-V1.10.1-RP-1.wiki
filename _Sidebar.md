@@ -5,7 +5,7 @@
 ## Sounding Rockets
 ### [Sprint Class](https://github.com/pike82/KSP-V1.10.1-RP-1/wiki/Sprint-Class)
 ### [Archer Class](https://github.com/pike82/KSP-V1.10.1-RP-1/wiki/Archer-Class)
-### [Javelin Class TBC](https://github.com/pike82/KSP-V1.3.1-RP-1/wiki/Javelin-Class)
+### [Javelin Class TBC](https://github.com/pike82/KSP-V1.10.1-RP-1/wiki/Javelin-Class)
 
 ## Boosters
 ### [Hammer Class TBC](https://github.com/pike82/KSP-V1.3.1-RP-1/wiki/Hammer-Class)
