@@ -69,7 +69,7 @@ Set pitch to 85.
 
 **R&D Tech Level:** 1st Engine
 
-**Build Costs:** 71132
+**Build Costs:** 1132
 ## Files
 **Craft file:** [Archer Mk1-Film](https://github.com/pike82/KSP-V1.10.1-RP-1/blob/master/Craft/Archer%20Mk1%20Film.craft)
 
@@ -77,5 +77,5 @@ Set pitch to 85.
 ## Misc
 **Comments:** 
 
-Set pitch to 85.
+Set pitch to 80.
 ***
