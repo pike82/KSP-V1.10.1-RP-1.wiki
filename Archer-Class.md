@@ -45,9 +45,9 @@ Removing the engines and filling the tanks with 370 units of sounding payload al
 
 **R&D Tech Level:** 1st Engine
 
-**Build Costs:** 705 - TBC
+**Build Costs:** 765 
 ## Files
-**Craft file:** [Archer Mk1](https://github.com/pike82/KSP-V1.10.1-RP-1/blob/master/Craft/Archer%20Mk1%20Bio.craft)
+**Craft file:** [Archer Mk1-Bio](https://github.com/pike82/KSP-V1.10.1-RP-1/blob/master/Craft/Archer%20Mk1%20Bio.craft)
 
 **KOS Code:** [KOS Archer](https://github.com/pike82/KSP-V1.10.1-RP-1/blob/master/Sounding_Rockets/Archer.ks)
 ## Misc
@@ -69,9 +69,9 @@ Set pitch to 85.
 
 **R&D Tech Level:** 1st Engine
 
-**Build Costs:** 705 TBC
+**Build Costs:** 71132
 ## Files
-**Craft file:** [Archer Mk1](https://github.com/pike82/KSP-V1.10.1-RP-1/blob/master/Craft/Archer%20Mk1%20Film.craft)
+**Craft file:** [Archer Mk1-Film](https://github.com/pike82/KSP-V1.10.1-RP-1/blob/master/Craft/Archer%20Mk1%20Film.craft)
 
 **KOS Code:** [KOS Archer](https://github.com/pike82/KSP-V1.10.1-RP-1/blob/master/Sounding_Rockets/Archer.ks)
 ## Misc
