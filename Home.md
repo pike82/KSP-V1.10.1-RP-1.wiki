@@ -4,6 +4,8 @@
 Double check if HP tank is needed. This can save mass if you have a HP tank but an engine that does not need it.
 Don't forget to unpack the spare chutes to save on mass and cost (default is 5)
 
+Mix VAB and RnD points until about 20 VAB points for getting FO, from then put all into RnD until FO.
+
 Take path to inter planetary comms and 1962 engines as most direct path after getting first rocket planes. Orbital Manned space flight can come latter but these will give you good science from the interplanetary missions.
 
 A second VAB line is not worth it until you have around 200 points in the VAB upgrades. Better off spending the money in speeding up the production line before that point as the ROI on the increased VAB speed and second line is not worth it. (similar for science, only unlock as required to progress the tech tree). 
