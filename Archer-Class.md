@@ -34,7 +34,7 @@ Removing the engines and filling the tanks with 370 units of sounding payload al
 ***
 
 # Archer Mk1-Bio
-![](https://i.imgur.com/qQu0Xi0.png)
+![](https://i.imgur.com/hygroqE.png)
 
 ## Parameters
 **Class:** Sounding Rocket
@@ -58,7 +58,7 @@ Set pitch to 85.
 ***
 
 # Archer Mk1-Film
-![](https://i.imgur.com/qQu0Xi0.png)
+![](https://i.imgur.com/3oMlXP9.png)
 
 ## Parameters
 **Class:** Sounding Rocket
