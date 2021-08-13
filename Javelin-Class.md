@@ -34,8 +34,8 @@ This Class consists of:\
 
 ***
 
-# Archer Mk1
-![](https://i.imgur.com/qQu0Xi0.png)
+# Javelin Mk2
+![](https://i.imgur.com/pitWXQs.png)
 
 ## Parameters
 **Class:** Sounding Rocket
@@ -46,7 +46,7 @@ This Class consists of:\
 
 **R&D Tech Level:** 3rd Engine and Material science and 2nd avionics
 
-**Build Costs:** 705
+**Build Costs:** 2,577
 ## Files
 **Craft file:** [Javelin Mk1](https://github.com/pike82/KSP-V1.10.1-RP-1/blob/master/Craft/Javelin%20Mk2.craft)
 
