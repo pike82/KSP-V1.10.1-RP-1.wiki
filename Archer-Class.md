@@ -12,7 +12,7 @@ This Class consists of:\
 ![](https://i.imgur.com/qQu0Xi0.png)
 
 ## Parameters
-**Class:** Sounding Rocket
+**Class:** L1 -Sounding Rocket
 
 **Type:** Sub-orbital
 
@@ -37,7 +37,7 @@ Removing the engines and filling the tanks with 370 units of sounding payload al
 ![](https://i.imgur.com/hygroqE.png)
 
 ## Parameters
-**Class:** Sounding Rocket
+**Class:** L1 -Sounding Rocket
 
 **Type:** Sub-orbital
 
@@ -61,7 +61,7 @@ Set pitch to 85.
 ![](https://i.imgur.com/3oMlXP9.png)
 
 ## Parameters
-**Class:** Sounding Rocket
+**Class:** L1 -Sounding Rocket
 
 **Type:** Sub-orbital
 
