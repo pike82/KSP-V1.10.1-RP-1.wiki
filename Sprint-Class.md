@@ -12,7 +12,7 @@ This Class consists of:\
 ![](https://i.imgur.com/YtQTSEu.png)
 
 ## Parameters
-**Class:** Sounding Rocket
+**Class:** L1-Sounding Rocket
 
 **Type:** Sub-orbital
 
@@ -34,7 +34,7 @@ No payload only science, which can just get to the Karman line
 ![](https://i.imgur.com/QIAjaLa.png)
 
 ## Parameters
-**Class:** Sounding Rocket
+**Class:** L1-Sounding Rocket
 
 **Type:** Sub-orbital
 
@@ -55,7 +55,7 @@ Extended body with upgraded engine which can reach space.
 ![](https://i.imgur.com/nXI7PbM.png)
 
 ## Parameters
-**Class:** Sounding Rocket
+**Class:** L1-Sounding Rocket
 
 **Type:** Sub-orbital
 
