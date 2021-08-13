@@ -12,7 +12,7 @@ This Class consists of:\
 ![](https://i.imgur.com/Mk9Pnc3.png)
 
 ## Parameters
-**Class:** Sounding Rocket
+**Class:** L2 - Sounding Rocket
 
 **Type:** Orbital
 
@@ -20,7 +20,7 @@ This Class consists of:\
 
 **R&D Tech Level:** 3rd Engine and Material science, 1st avionics
 
-**Build Costs:** 705
+**Build Costs:** 1692
 ## Files
 **Craft file:** [Javelin Mk1](https://github.com/pike82/KSP-V1.10.1-RP-1/blob/master/Craft/Javelin%20Mk1.craft)
 
@@ -38,7 +38,7 @@ This Class consists of:\
 ![](https://i.imgur.com/pitWXQs.png)
 
 ## Parameters
-**Class:** Sounding Rocket
+**Class:** L2 - Sounding Rocket
 
 **Type:** Orbital
 
