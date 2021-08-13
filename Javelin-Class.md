@@ -26,6 +26,8 @@ This Class consists of:\
 **KOS Code:** [KOS Javelin](https://github.com/pike82/KSP-V1.10.1-RP-1/blob/master/Sounding_Rockets/Javelin.ks)
 ## Misc
 **Comments:** 
-
+ 
+*Orbit: 87, 90
+*Polar: 88, 180
 
 ***
