@@ -54,6 +54,8 @@ This Class consists of:\
 ## Misc
 **Comments:** 
  
+* Base orbit 150 x 3,000km
+
 **Orbit (above 300km Pe):** 88.1, 90
 
 ***
