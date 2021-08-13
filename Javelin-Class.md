@@ -27,8 +27,8 @@ This Class consists of:\
 ## Misc
 **Comments:** 
  
-*Orbit: 87, 90
+**Orbit:** 87, 90
 
-*Polar: 88, 180
+**Polar:** 88, 180
 
 ***
