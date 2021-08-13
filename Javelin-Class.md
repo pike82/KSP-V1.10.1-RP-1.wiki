@@ -8,8 +8,8 @@ This Class consists of:\
 
 ***
 
-# Archer Mk1
-![](https://i.imgur.com/qQu0Xi0.png)
+# Javelin Mk1
+![](https://i.imgur.com/Mk9Pnc3.png)
 
 ## Parameters
 **Class:** Sounding Rocket
@@ -56,6 +56,8 @@ This Class consists of:\
  
 * Base orbit 150 x 3,000km
 
-**Orbit (above 300km Pe):** 88.1, 90
+**Orbit (FSO):** 87.5, 90 
+
+**Orbit (First Solar):** 88.1, 90
 
 ***
