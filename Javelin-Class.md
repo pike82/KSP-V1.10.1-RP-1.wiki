@@ -34,8 +34,6 @@ This Class consists of:\
 
 ***
 
-***
-
 # Archer Mk1
 ![](https://i.imgur.com/qQu0Xi0.png)
 
@@ -46,7 +44,7 @@ This Class consists of:\
 
 **R&D Costs:** Approx 8,500
 
-**R&D Tech Level:** 3rd Engine and Material science, 1st avionics
+**R&D Tech Level:** 3rd Engine and Material science and 2nd avionics
 
 **Build Costs:** 705
 ## Files
