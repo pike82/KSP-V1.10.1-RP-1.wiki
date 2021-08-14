@@ -12,13 +12,13 @@ This Class consists of:\
 ![](https://i.imgur.com/Mk9Pnc3.png)
 
 ## Parameters
-**Class:** L2 - Sounding Rocket
+**Class:** L2 - Booster
 
 **Type:** Orbital
 
-**R&D Costs:** Approx 135,000
+**R&D Costs:** Approx 95,000
 
-**R&D Tech Level:** 3rd Engine and Material science, 1st avionics
+**R&D Tech Level:** 4th Engine, 3rd Material science, 2nd avionics
 
 **Build Costs:** 1692
 ## Files
