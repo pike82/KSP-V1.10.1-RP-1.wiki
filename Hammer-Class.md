@@ -34,7 +34,7 @@ This Class consists of:\
 
 ***
 
-# Javelin Mk2
+# Hammer Mk2
 ![](https://i.imgur.com/pitWXQs.png)
 
 ## Parameters
@@ -42,7 +42,7 @@ This Class consists of:\
 
 **Type:** Orbital
 
-**R&D Costs:** Approx 8,500
+**R&D Costs:** Approx 26,000
 
 **R&D Tech Level:** 3rd Engine and Material science and 2nd avionics
 
@@ -50,7 +50,7 @@ This Class consists of:\
 ## Files
 **Craft file:** [Javelin Mk2](https://github.com/pike82/KSP-V1.10.1-RP-1/blob/master/Craft/Javelin%20Mk2.craft)
 
-**KOS Code:** [KOS Javelin](https://github.com/pike82/KSP-V1.10.1-RP-1/blob/master/Sounding_Rockets/Javelin.ks)
+**KOS Code:** [KOS Hammer](https://github.com/pike82/KSP-V1.10.1-RP-1/blob/master/Sounding_Rockets/Hammer.ks)
 ## Misc
 **Comments:** 
  
