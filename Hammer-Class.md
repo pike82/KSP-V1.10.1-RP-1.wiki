@@ -11,9 +11,9 @@ This Class consists of:\
 # Hammer Mk1
 ![](https://i.imgur.com/dF7BzWt.png)
 ## Parameters
-**Class:** L2 - Booster
+**Class:** L2 - Sounding Rocket
 
-**Type:** Orbital
+**Type:** High Orbital
 
 **R&D Costs:** Approx 95,000
 
@@ -36,7 +36,7 @@ This Class consists of:\
 ## Parameters
 **Class:** L2 - Sounding Rocket
 
-**Type:** Orbital
+**Type:** High Orbital
 
 **R&D Costs:** Approx 26,000
 
