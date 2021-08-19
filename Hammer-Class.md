@@ -8,7 +8,7 @@ This Class consists of:\
 
 ***
 
-# Javelin Mk1
+# Hammer Mk1
 ![](https://i.imgur.com/dF7BzWt.png)
 ## Parameters
 **Class:** L2 - Booster
