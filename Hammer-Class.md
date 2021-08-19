@@ -1,10 +1,10 @@
-# Javelin Class
+# Hammer Class
 
 First multistage sounding rocket and is capable of 3000km down range. 
 
 This Class consists of:\
-[Javelin Mk1](#Javelin-Mk1)\
-[Javelin Mk2](#Javelin-Mk2)
+[Hammer Mk1](#Hammer-Mk1)\
+[Hammer Mk2](#Hammer-Mk2)
 
 ***
 
@@ -20,17 +20,14 @@ This Class consists of:\
 
 **R&D Tech Level:** 4th Engine, 3rd Material science, 2nd avionics
 
-**Build Costs:** 1692
+**Build Costs:** tbc1692
 ## Files
-**Craft file:** [Javelin Mk1](https://github.com/pike82/KSP-V1.10.1-RP-1/blob/master/Craft/Javelin%20Mk1.craft)
+**Craft file:** [Hammer Mk1](https://github.com/pike82/KSP-V1.10.1-RP-1/blob/master/Craft/JHammer%20Mk1.craft)
 
-**KOS Code:** [KOS Javelin](https://github.com/pike82/KSP-V1.10.1-RP-1/blob/master/Sounding_Rockets/Javelin.ks)
+**KOS Code:** [KOS Javelin](https://github.com/pike82/KSP-V1.10.1-RP-1/blob/master/Sounding_Rockets/Hammer.ks)
 ## Misc
 **Comments:** 
  
-**Orbit:** 87, 90
-
-**Polar:** 87.5, 180
 
 ***
 
@@ -44,20 +41,15 @@ This Class consists of:\
 
 **R&D Costs:** Approx 26,000
 
-**R&D Tech Level:** 3rd Engine and Material science and 2nd avionics
+**R&D Tech Level:** tbc4th Engine, 3rd Material science, 2nd avionics
 
-**Build Costs:** 2,577
+**Build Costs:** tbc2,577
 ## Files
-**Craft file:** [Javelin Mk2](https://github.com/pike82/KSP-V1.10.1-RP-1/blob/master/Craft/Javelin%20Mk2.craft)
+**Craft file:** [Hammer Mk2](https://github.com/pike82/KSP-V1.10.1-RP-1/blob/master/Craft/Hammer%20Mk2.craft)
 
 **KOS Code:** [KOS Hammer](https://github.com/pike82/KSP-V1.10.1-RP-1/blob/master/Sounding_Rockets/Hammer.ks)
 ## Misc
 **Comments:** 
- 
-* Base orbit 150 x 3,000km
 
-**Orbit (FSO):** 87.5, 90 
-
-**Orbit (First Solar):** 88.1, 90
 
 ***
