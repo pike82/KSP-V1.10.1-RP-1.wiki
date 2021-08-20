@@ -7,7 +7,7 @@ This Class consists of:\
 [Bluebird Mk2](#Bluebird-Mk2)
 
 # Bluebird Mk1
-![](https://i.imgur.com/31WwJ5P.png)
+![](https://i.imgur.com/PcmfHCZ.png)
 
 ## Parameters
 **Class:** L2 - Booster
