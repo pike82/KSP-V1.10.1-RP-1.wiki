@@ -10,7 +10,7 @@
 
 ## Boosters
 
-### [Bluebird Class TBC](https://github.com/pike82/KSP-V1.10.1-RP-1/wiki/Bluebird-Class)
+### [Bluebird Class](https://github.com/pike82/KSP-V1.10.1-RP-1/wiki/Bluebird-Class)
 ### [Hawk Class TBC](https://github.com/pike82/KSP-V1.3.1-RP-1/wiki/Hawk-Class)
 
 ## Missions
