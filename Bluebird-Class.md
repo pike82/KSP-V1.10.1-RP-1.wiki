@@ -3,8 +3,7 @@
 First Class capable of high orbital
 
 This Class consists of:\
-[Bluebird Mk1](#Bluebird-Mk1)\
-[Bluebird Mk2](#Bluebird-Mk2)
+[Bluebird Mk1](#Bluebird-Mk1)
 
 # Bluebird Mk1
 ![](https://i.imgur.com/PcmfHCZ.png)
