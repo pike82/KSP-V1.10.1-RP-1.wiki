@@ -19,7 +19,7 @@ These missions consists of:\
 
 **Build Costs:** 2,577
 ## Files
-**Craft file:** [Bluebird Mk1 - Zeus](https://github.com/pike82/KSP-V1.10.1-RP-1/blob/master/Craft/Bluebird%20Mk1%20Zeus.craft)
+**Craft file:** [Bluebird Mk1-Zeus](https://github.com/pike82/KSP-V1.10.1-RP-1/blob/master/Craft/Bluebird%20Mk1-Zeus.craft)
 
 **KOS Code:** [KOS Zeus](https://github.com/pike82/KSP-V1.10.1-RP-1/blob/master/Missions/Zeus.ks)
 ## Misc
