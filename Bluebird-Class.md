@@ -3,38 +3,14 @@
 First Class capable of high orbital
 
 This Class consists of:\
-[Hammer Mk1](#Hammer-Mk1)\
-[Hammer Mk2](#Hammer-Mk2)
+[Bluebird Mk1](#Bluebird-Mk1)\
+[Bluebird Mk2](#Bluebird-Mk2)
 
-***
-
-# Hammer Mk1
-![](https://i.imgur.com/dF7BzWt.png)
-## Parameters
-**Class:** L2 - Sounding Rocket
-
-**Type:** High Orbital
-
-**R&D Costs:** Approx 95,000
-
-**R&D Tech Level:** 4th Engine, 3rd Material science, 2nd avionics
-
-**Build Costs:** 2908
-## Files
-**Craft file:** [Hammer Mk1](https://github.com/pike82/KSP-V1.10.1-RP-1/blob/master/Craft/JHammer%20Mk1.craft)
-
-**KOS Code:** [KOS Javelin](https://github.com/pike82/KSP-V1.10.1-RP-1/blob/master/Sounding_Rockets/Hammer.ks)
-## Misc
-**Comments:** 
- 
-
-***
-
-# Hammer Mk2
+# Bluebird Mk1
 ![](https://i.imgur.com/31WwJ5P.png)
 
 ## Parameters
-**Class:** L2 - Sounding Rocket
+**Class:** L2 - Booster
 
 **Type:** High Orbital
 
@@ -44,9 +20,9 @@ This Class consists of:\
 
 **Build Costs:** 2,577
 ## Files
-**Craft file:** [Hammer Mk2](https://github.com/pike82/KSP-V1.10.1-RP-1/blob/master/Craft/Hammer%20Mk2.craft)
+**Craft file:** [Bluebird Mk2](https://github.com/pike82/KSP-V1.10.1-RP-1/blob/master/Craft/Bluebird%20Mk1.craft)
 
-**KOS Code:** [KOS Hammer](https://github.com/pike82/KSP-V1.10.1-RP-1/blob/master/Sounding_Rockets/Hammer.ks)
+**KOS Code:** [KOS Bluebird](https://github.com/pike82/KSP-V1.10.1-RP-1/blob/master/Booster/Bluebird.ks)
 ## Misc
 **Comments:** 
 
