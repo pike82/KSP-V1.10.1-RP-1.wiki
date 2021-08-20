@@ -14,8 +14,8 @@
 ### [Hawk Class TBC](https://github.com/pike82/KSP-V1.3.1-RP-1/wiki/Hawk-Class)
 
 ## Missions
-### [Outreach Class TBC](https://github.com/pike82/KSP-V1.3.1-RP-1/wiki/Outreach-Class)
 ### [Zeus Class TBC](https://github.com/pike82/KSP-V1.3.1-RP-1/wiki/Zeus-Class)
+### [Outreach Class TBC](https://github.com/pike82/KSP-V1.3.1-RP-1/wiki/Outreach-Class)
 ### [Luna Class TBC](https://github.com/pike82/KSP-V1.3.1-RP-1/wiki/Luna-Class)
 ### [Cygnus Class TBC](https://github.com/pike82/KSP-V1.3.1-RP-1/wiki/Cygnus-Class)
 ### [Explorer Class TBC](https://github.com/pike82/KSP-V1.3.1-RP-1/wiki/Explorer-Class)
