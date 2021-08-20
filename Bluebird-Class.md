@@ -1,6 +1,6 @@
 # Bluebird Class
 
-First Class capable of high orbital
+First class capable of high orbital LEO.
 
 This Class consists of:\
 [Bluebird Mk1](#Bluebird-Mk1)
