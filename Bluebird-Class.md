@@ -1,4 +1,4 @@
-# Hammer Class
+# Bluebird Class
 
 First Class capable of high orbital
 
