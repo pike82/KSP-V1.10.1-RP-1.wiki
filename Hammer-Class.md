@@ -1,6 +1,6 @@
 # Hammer Class
 
-First Class capable of high orbital
+First Class capable of orbital insertion with significant margin for LEO experiments.
 
 This Class consists of:\
 [Hammer Mk1](#Hammer-Mk1)
