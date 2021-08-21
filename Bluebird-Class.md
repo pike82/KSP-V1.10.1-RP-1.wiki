@@ -38,13 +38,13 @@ Can put roughly 300kg into LEO.
 
 **Type:** High Orbital
 
-**R&D Costs:** Approx TBD
+**R&D Costs:** Approx 19,000
 
 **R&D Tech Level:** 5th Engine, 3rd Material science, 2nd avionics
 
-**Build Costs:** TBC
+**Build Costs:** 2,995
 ## Files
-**Craft file:** [Bluebird Mk1](https://github.com/pike82/KSP-V1.10.1-RP-1/blob/master/Craft/Bluebird%20Mk1.craft)
+**Craft file:** [Bluebird Mk1](https://github.com/pike82/KSP-V1.10.1-RP-1/blob/master/Craft/Bluebird%20Mk2.craft)
 
 **KOS Code:** [KOS Bluebird](https://github.com/pike82/KSP-V1.10.1-RP-1/blob/master/Booster/Bluebird.ks)
 ## Misc
