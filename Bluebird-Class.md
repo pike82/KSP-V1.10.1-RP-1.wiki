@@ -26,7 +26,7 @@ This Class consists of:\
 ## Misc
 **Comments:** 
 
-Can put roughly 300kg into LEO without a third stage.
+Can put roughly 300kg into LEO.
 
 ***
 
@@ -50,6 +50,6 @@ Can put roughly 300kg into LEO without a third stage.
 ## Misc
 **Comments:** 
 
-Can put roughly 350kg into LEO without a third stage.
+Can put roughly 350kg into LEO.
 
 ***
