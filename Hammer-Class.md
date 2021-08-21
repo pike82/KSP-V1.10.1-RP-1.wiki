@@ -26,5 +26,6 @@ This Class consists of:\
 ## Misc
 **Comments:** 
  
+Without a third stage it can put around 200kg into LEO.
 
 ***
