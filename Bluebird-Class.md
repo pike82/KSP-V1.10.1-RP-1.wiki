@@ -3,7 +3,8 @@
 First class capable of high orbital LEO.
 
 This Class consists of:\
-[Bluebird Mk1](#Bluebird-Mk1)
+[Bluebird Mk1](#Bluebird-Mk1)\
+[Bluebird Mk2](#Bluebird-Mk2)
 
 # Bluebird Mk1
 ![](https://i.imgur.com/PcmfHCZ.png)
@@ -15,7 +16,7 @@ This Class consists of:\
 
 **R&D Costs:** Approx 26,000
 
-**R&D Tech Level:** tbc4th Engine, 3rd Material science, 2nd avionics
+**R&D Tech Level:** 4th Engine, 3rd Material science, 2nd avionics
 
 **Build Costs:** 2,577
 ## Files
@@ -39,7 +40,7 @@ Can put roughly 300kg into LEO without a third stage.
 
 **R&D Costs:** Approx TBD
 
-**R&D Tech Level:** tbc4th Engine, 3rd Material science, 2nd avionics
+**R&D Tech Level:** 5th Engine, 3rd Material science, 2nd avionics
 
 **Build Costs:** TBC
 ## Files
