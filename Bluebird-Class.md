@@ -1,6 +1,6 @@
 # Bluebird Class
 
-First class capable of high orbital LEO.
+First class capable of high orbital LEO with a propulsion based 3 stage mission.
 
 This Class consists of:\
 [Bluebird Mk1](#Bluebird-Mk1)\
