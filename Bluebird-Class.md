@@ -12,7 +12,7 @@ This Class consists of:\
 ## Parameters
 **Class:** L2 - Booster
 
-**Type:** High Orbital
+**Type:** Orbital
 
 **R&D Costs:** Approx 26,000
 
@@ -30,13 +30,13 @@ Can put roughly 300kg into LEO.
 
 ***
 
-# Bluebird Mk1
+# Bluebird Mk2
 ![](https://i.imgur.com/PcmfHCZ.png)
 
 ## Parameters
 **Class:** L2 - Booster
 
-**Type:** High Orbital
+**Type:** Orbital
 
 **R&D Costs:** Approx 19,000
 
