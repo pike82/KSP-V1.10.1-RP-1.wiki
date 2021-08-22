@@ -2,9 +2,12 @@
    
 ## TIPS
 Double check if HP tank is needed. This can save mass if you have a HP tank but an engine that does not need it.
+
 Don't forget to unpack the spare chutes to save on mass and cost (default is 5)
 
-Mix VAB and RnD points until about 20 VAB points for getting FO, from then put all into RnD until FO.
+Reduce the fairing density to min to save mass unless it is needed for heat protection.
+
+1:1 VAB and R&D points until about 20 then try to maintain about 1:1.5 ratio favouring faster R&D as it will be more of a limiter for contracts.
 
 Take path to inter planetary comms and 1962 engines as most direct path after getting first rocket planes. Orbital Manned space flight can come latter but these will give you good science from the interplanetary missions.
 
