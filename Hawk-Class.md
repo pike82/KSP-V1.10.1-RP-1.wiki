@@ -13,7 +13,7 @@ This Class consists of:\
 
 **Type:** Orbital
 
-**R&D Costs:** Approx TBC 77,000 tooling
+**R&D Costs:** Approx 210,000
 
 **R&D Tech Level:** TBC 6th Engine, 3rd Material science, 4th avionics
 
