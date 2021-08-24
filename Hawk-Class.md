@@ -25,6 +25,6 @@ This Class consists of:\
 ## Misc
 **Comments:** 
 
-Can put roughly 1,600kg into LEO.
+Can put roughly 1,700kg into LEO.
 
 ***
