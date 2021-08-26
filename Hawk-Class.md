@@ -3,21 +3,21 @@
 First pure booster class. Capable of high orbital LEO with a 3 stage mission.
 
 This Class consists of:\
-[Bluebird Mk1](#Bluebird-Mk1)
+[Hawk Mk1](#Bluebird-Mk1)
 
-# Bluebird Mk1
-![](https://i.imgur.com/PcmfHCZ.png)
+# Hawk Mk1
+![](https://i.imgur.com/yBkZcOb.png)
 
 ## Parameters
-**Class:** L2 - Booster
+**Class:** L3 - Booster
 
 **Type:** Orbital
 
 **R&D Costs:** Approx 210,000
 
-**R&D Tech Level:** TBC 6th Engine, 3rd Material science, 4th avionics
+**R&D Tech Level:** 6th Engine, 3rd Material science, 4th avionics
 
-**Build Costs:** TBC
+**Build Costs:** 4800
 ## Files
 **Craft file:** [Hawk Mk1](https://github.com/pike82/KSP-V1.10.1-RP-1/blob/master/Craft/Hawk%20Mk1.craft)
 
@@ -25,6 +25,6 @@ This Class consists of:\
 ## Misc
 **Comments:** 
 
-Can put roughly 1,700kg into LEO.
+Can put roughly 1,700kg into LEO and send missions to the moon.
 
 ***
