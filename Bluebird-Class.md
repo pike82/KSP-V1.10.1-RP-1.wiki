@@ -1,6 +1,6 @@
 # Bluebird Class
 
-First pure booster class. Capable of high orbital LEO with a 3 stage mission.
+First pure booster class based off the Hammer Class. Capable of high orbital LEO with a 3 stage mission.
 
 This Class consists of:\
 [Bluebird Mk1](#Bluebird-Mk1)\
@@ -50,6 +50,6 @@ Can put roughly 300kg into LEO.
 ## Misc
 **Comments:** 
 
-Can put roughly 350kg into LEO.
+Upgraded engines can put roughly 350kg into LEO.
 
 ***
