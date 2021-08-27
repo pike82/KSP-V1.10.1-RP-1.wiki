@@ -34,7 +34,7 @@ Can put roughly 300kg into LEO.
 ![](https://i.imgur.com/nJLFsnv.png)
 
 ## Parameters
-**Class:** L2 - Booster
+**Class:** L3 - Booster
 
 **Type:** Orbital
 
@@ -50,6 +50,6 @@ Can put roughly 300kg into LEO.
 ## Misc
 **Comments:** 
 
-Upgraded engines can put roughly 350kg into LEO.
+Upgraded engines can put roughly 350kg into LEO. Note the extended tanks push this over the L2 pad limit.
 
 ***
