@@ -5,7 +5,7 @@ First Interplanetary Missions with Flyby's.
 These missions consists of:\
 [Explorer](#Explorer)
 
-# Zeus
+# Explorer
 ![](https://i.imgur.com/sWdWkVJ.png)
 
 ## Parameters
