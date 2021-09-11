@@ -1,30 +1,30 @@
-# Zeus Missions
+# Explorer Missions
 
-Simple LEO spin stabilised missions.
+First Interplanetary Missions with Flyby's.
 
 These missions consists of:\
-[Zeus](#Zeus)
+[Explorer](#Explorer)
 
 # Zeus
-![](https://i.imgur.com/ykFRn8U.png)
+![](https://i.imgur.com/sWdWkVJ.png)
 
 ## Parameters
-**Class:** LEO Mission
+**Class:** Interplanetary Mission
 
-**Type:** High Orbital
+**Type:** Inner Planets
 
-**R&D Costs:** Combined with Mk1 bluebird
+**R&D Costs:** Approx 5,000 + Combined with Hawk Mk2
 
-**R&D Tech Level:** Combined with Mk1 bluebird
+**R&D Tech Level:** Combined with Hawk Mk2
 
-**Build Costs:** Combined with Mk1 bluebird
+**Build Costs:** Combined with Hawk Mk2
 ## Files
-**Craft file:** [Bluebird Mk1-Zeus](https://github.com/pike82/KSP-V1.10.1-RP-1/blob/master/Craft/Bluebird%20Mk1-Zeus.craft)
+**Craft file:** [Hawk Mk2-Explorer1](https://github.com/pike82/KSP-V1.10.1-RP-1/blob/master/Craft/Hawk%20Mk2-Explorer1.craft)
 
-**KOS Code:** [KOS Zeus](https://github.com/pike82/KSP-V1.10.1-RP-1/blob/master/Missions/Zeus.ks)
+**KOS Code:** [KOS Zeus](https://github.com/pike82/KSP-V1.10.1-RP-1/blob/master/Missions/Explorer1.ks)
 ## Misc
 **Comments:** 
 
-Simple spin stabilised AJ-27 engine mission package for science or other payloads.
+Agena engine for main transfer which can reach Venus.
 
 ***
