@@ -38,7 +38,7 @@ Can put roughly 1,700kg into LEO and send missions to the moon.
 
 **Type:** Orbital
 
-**R&D Costs:** Approx 50,000
+**R&D Costs:** Approx 60,000
 
 **R&D Tech Level:** 7th Engine, 3rd Material science, 4th avionics
 
