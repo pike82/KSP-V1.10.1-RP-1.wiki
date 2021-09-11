@@ -21,7 +21,7 @@ These missions consists of:\
 ## Files
 **Craft file:** [Hawk Mk2-Explorer1](https://github.com/pike82/KSP-V1.10.1-RP-1/blob/master/Craft/Hawk%20Mk2-Explorer1.craft)
 
-**KOS Code:** [KOS Zeus](https://github.com/pike82/KSP-V1.10.1-RP-1/blob/master/Missions/Explorer1.ks)
+**KOS Code:** [KOS Explorer1](https://github.com/pike82/KSP-V1.10.1-RP-1/blob/master/Missions/Explorer1.ks)
 ## Misc
 **Comments:** 
 
