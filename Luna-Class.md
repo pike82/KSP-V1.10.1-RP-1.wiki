@@ -3,8 +3,8 @@
 Guided moon missions.
 
 These missions consists of:\
-[Luna1](#Luna 1)\
-[Luna2](#Luna 2)
+[Luna1](#Luna-1)\
+[Luna2](#Luna-2)
 
 # Luna 1
 ![](https://i.imgur.com/coMur4N.png)
