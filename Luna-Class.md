@@ -5,8 +5,8 @@ Guided moon missions.
 These missions consists of:\
 [Luna1](#Luna 1)
 
-# Zeus
-![](https://i.imgur.com/EfbyF5x.png)
+# Luna
+![](https://i.imgur.com/coMur4N.png)
 
 ## Parameters
 **Class:** Luna Mission
