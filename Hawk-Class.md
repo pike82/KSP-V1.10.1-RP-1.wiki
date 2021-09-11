@@ -30,8 +30,8 @@ Can put roughly 1,700kg into LEO and send missions to the moon.
 
 ***
 
-# Hawk Mk1
-![](https://i.imgur.com/yBkZcOb.png)
+# Hawk Mk2
+![](https://i.imgur.com/M0sZzrG.png)
 
 ## Parameters
 **Class:** L3 - Booster
